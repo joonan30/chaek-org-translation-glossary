@@ -1,15 +1,29 @@
 #en	ko	mode
+attenuation bias	감쇠 편향	translate
+auxiliary regression	보조 회귀	translate
 censoring	censoring	keep
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
+deviance residual	이탈도 잔차	translate
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
 hazard ratio	hazard ratio	keep
 incidence rate ratio	incidence rate ratio	keep
+joint model	결합 모형	translate
 linear mixed model	linear mixed model	keep
+linear predictor	선형 예측자	translate
+nuisance covariate	주된 관심 대상이 아닌 공변량	translate
 odds ratio	odds ratio	keep
+omitted-variable bias	누락변수 편향	translate
+one-sided residualization	한쪽 변수만 잔차화하는 방법	translate
+ordinary least squares	보통최소제곱법	translate
+partial regression	부분 회귀	translate
+Pearson residual	피어슨 잔차	translate
+Poisson family	포아송 분포족	translate
 proportional hazards	proportional hazards	keep
+raw residual	원잔차	translate
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
+residualization	잔차화	translate
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep

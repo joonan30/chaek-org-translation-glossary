@@ -65,14 +65,14 @@ genome	genome	keep
 | 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 15 |
 | 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 16 |
 | 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 9 |
-| 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 6 |
+| 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 7 |
 | 생명과학 | 대사체학 | [질량분석](glossary/biosciences/metabolomics/mass-spectrometry.tsv) | 14 |
 | 생명과학 | 대사체학 | [화합물 동정](glossary/biosciences/metabolomics/identification.tsv) | 8 |
-| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 8 |
+| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 12 |
 | 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 7 |
 | 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 5 |
 | 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 8 |
 | 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 23 |
-| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 14 |
+| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 28 |
 | 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 12 |
 | 컴퓨터과학 | 기계학습 | [표현과 차원 축소](glossary/computer-science/machine-learning/representations.tsv) | 8 |

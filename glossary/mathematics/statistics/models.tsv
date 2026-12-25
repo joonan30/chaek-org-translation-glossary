@@ -2,9 +2,12 @@
 censoring	censoring	keep
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
+empirical Bayes	경험적 베이즈	translate
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
 hazard ratio	hazard ratio	keep
+hierarchical model	계층 모형	translate
+hyperparameter of a prior distribution	초모수	translate
 incidence rate ratio	incidence rate ratio	keep
 linear mixed model	linear mixed model	keep
 odds ratio	odds ratio	keep

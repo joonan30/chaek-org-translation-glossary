@@ -1,9 +1,13 @@
 #en	ko	mode
 binomial distribution	binomial distribution	keep
+conditional independence	조건부 독립	translate
 hypergeometric distribution	hypergeometric distribution	keep
 null distribution	null distribution	keep
 overdispersion	overdispersion	keep
 posterior probability	posterior probability	keep
 prior probability	prior probability	keep
+rate parameter of a gamma distribution	율 모수	translate
+reference distribution	기준분포	translate
+shape parameter	형상 모수	translate
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep

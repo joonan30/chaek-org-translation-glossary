@@ -1,7 +1,11 @@
 #en	ko	mode
 binomial test	binomial test	keep
 Bonferroni correction	Bonferroni correction	keep
+case series	증례군	translate
 confidence interval	confidence interval	keep
+coverage probability	포함확률	translate
+cross-product ratio	교차곱비	translate
+directional alternative hypothesis	방향성 대립가설	translate
 enrichment test	enrichment 검정	translate
 false discovery rate	false discovery rate	keep
 family of tests	family of tests	keep
@@ -10,6 +14,7 @@ Fisher's exact test	Fisher's exact test	keep
 hypergeometric test	hypergeometric test	keep
 likelihood ratio test	likelihood ratio test	keep
 Mann-Whitney U test	Mann-Whitney U test	keep
+nominal p-value	명목 p-value	translate
 null hypothesis	null hypothesis	keep
 null model	null model	keep
 one-sided test	one-sided test	keep

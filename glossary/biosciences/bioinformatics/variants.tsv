@@ -2,6 +2,8 @@
 allele balance	allele balance	keep
 allele-specific copy number	allele-specific copy number	keep
 call rate	판정률	translate
+callable base	variant를 판정할 수 있는 염기	translate
+callable region	variant를 판정할 수 있는 영역	translate
 common variant	common variant	keep
 copy number variant	copy number variant	keep
 cryptic exon	cryptic exon	keep
@@ -30,6 +32,8 @@ protein-truncating variant	protein-truncating variant	keep
 rare deleterious variant	rare deleterious variant	keep
 rare noncoding variant	rare noncoding variant	keep
 rare variant	rare variant	keep
+reading frame	해독틀	translate
+recurrence threshold	반복 발생 판정 기준	translate
 reference call	기준 서열과 일치한다는 판정	translate
 single-nucleotide variant	single-nucleotide variant	keep
 splicing variant	splicing variant	keep

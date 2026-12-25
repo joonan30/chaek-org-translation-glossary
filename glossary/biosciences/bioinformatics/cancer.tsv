@@ -2,11 +2,17 @@
 copy number signature	copy number 시그니쳐	translate
 exposure	exposure	keep
 gene fusion	gene fusion	keep
+intrinsic subtype	내재 아형	translate
 loss of heterozygosity	loss of heterozygosity	keep
 loss-of-heterozygosity	loss-of-heterozygosity	keep
+luminal A	내강형 A	translate
+luminal B	내강형 B	translate
 matched normal	matched normal	keep
 microsatellite instability	microsatellite instability	keep
+molecular subtype	분자 아형	translate
 mutation signature	mutation 시그니쳐	translate
 mutational signature	mutation 시그니쳐	translate
 somatic variant	somatic variant	keep
+stromal infiltration	기질 침윤	translate
+tissue composition	조직 구성	translate
 tumor purity	tumor purity	keep

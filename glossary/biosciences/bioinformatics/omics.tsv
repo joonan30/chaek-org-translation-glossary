@@ -12,9 +12,15 @@ differential methylation	differential methylation	keep
 differential phosphorylation	differential phosphorylation	keep
 differential splicing	differential splicing	keep
 differentially expressed gene	differentially expressed gene	keep
+early integration	초기 통합	translate
 fold change	fold change	keep
+instrument batch	기기 측정 배치	translate
+intermediate integration	중간 통합	translate
+late integration	후기 통합	translate
 log2 fold change	log2 fold change	keep
+metagene	메타유전자	translate
 multi-omics	멀티오믹스	translate
+multi-omics integration	멀티오믹스 통합	translate
 omics	오믹스	translate
 peak calling	peak calling	keep
 phosphopeptide enrichment	인산화 펩타이드 농축	translate

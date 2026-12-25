@@ -2,14 +2,19 @@
 censoring	censoring	keep
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
+complete-case filtering	완전 관측 사례 필터링	translate
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
 hazard ratio	hazard ratio	keep
 incidence rate ratio	incidence rate ratio	keep
 linear mixed model	linear mixed model	keep
+mean squared residual	평균제곱잔차	translate
 odds ratio	odds ratio	keep
+pooled analysis	합동 분석	translate
 proportional hazards	proportional hazards	keep
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
+selection effect	선택 효과	translate
 sensitivity analysis	sensitivity analysis	keep
+subsampling	부분 표집	translate

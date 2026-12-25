@@ -1,11 +1,17 @@
 #en	ko	mode
 ambient RNA	ambient RNA	keep
+capture compartment	포획 구획	translate
+capture efficiency	포획 효율	translate
+cell identity	세포 정체성	translate
+cell lineage	세포 계통	translate
 cell segmentation	cell segmentation	keep
 doublet	doublet	keep
 doublet removal	doublet removal	keep
+droplet-based assay	액적 기반 분석법	translate
 highly variable gene	highly variable gene	keep
 pseudobulk	pseudobulk	keep
 pseudotime	pseudotime	keep
+rank cutoff	순위 기준값	translate
 RNA velocity	RNA velocity	keep
 single-cell state dynamics modelling	단일세포 상태 동역학 모델링	translate
 spatial autocorrelation	spatial autocorrelation	keep

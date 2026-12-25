@@ -1,13 +1,22 @@
 #en	ko	mode
 ablation analysis	ablation analysis	keep
 ablation study	ablation study	keep
+boosted tree	부스팅 트리	translate
+boosting	부스팅	translate
+cell-level split	세포 단위 분할	translate
 consensus clustering	consensus clustering	keep
 convolutional neural network	convolutional neural network	keep
 cross-validation	cross-validation	keep
 dev set	dev set	keep
+donor-level split	공여자 단위 분할	translate
+ensemble model	앙상블 모형	translate
 evaluation set	evaluation set	keep
+generalization	일반화	translate
 genomic language model	genomic language model	keep
 knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
+memorization	암기	translate
 neural stochastic differential equation	신경 확률미분방정식	translate
 random forest	random forest	keep
+regression tree	회귀 트리	translate
+variable importance	변수 중요도	translate

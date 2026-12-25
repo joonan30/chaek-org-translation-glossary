@@ -11,5 +11,6 @@ odds ratio	odds ratio	keep
 proportional hazards	proportional hazards	keep
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
+response variable	반응변수	translate
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep

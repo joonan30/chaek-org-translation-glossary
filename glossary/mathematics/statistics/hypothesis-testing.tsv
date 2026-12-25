@@ -18,6 +18,7 @@ permutation test	permutation test	keep
 Q-value	Q-value	keep
 significance level	significance level	keep
 statistical power	statistical power	keep
+tied ranks	동순위	translate
 two-sided test	two-sided test	keep
 Wald test	Wald test	keep
 Wilcoxon rank-sum test	Wilcoxon rank-sum test	keep

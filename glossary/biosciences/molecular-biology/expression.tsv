@@ -8,3 +8,4 @@ intron retention	intron retention	keep
 isoform	isoform	keep
 post-translational modification	post-translational modification	keep
 synthetic enhancer	합성 인핸서	translate
+transcript	전사 산물	translate

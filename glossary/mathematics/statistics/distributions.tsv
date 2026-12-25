@@ -1,6 +1,7 @@
 #en	ko	mode
 binomial distribution	binomial distribution	keep
 hypergeometric distribution	hypergeometric distribution	keep
+mutual information	상호정보량	translate
 null distribution	null distribution	keep
 overdispersion	overdispersion	keep
 posterior probability	posterior probability	keep

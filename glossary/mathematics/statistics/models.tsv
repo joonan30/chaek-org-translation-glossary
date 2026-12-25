@@ -1,13 +1,18 @@
 #en	ko	mode
 censoring	censoring	keep
+Cholesky whitening	숄레스키 백색화	translate
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
 hazard ratio	hazard ratio	keep
+importance weight	중요도 가중치	translate
 incidence rate ratio	incidence rate ratio	keep
 linear mixed model	linear mixed model	keep
+log-likelihood ratio	로그 우도비	translate
+Mahalanobis distance	마할라노비스 거리	translate
 odds ratio	odds ratio	keep
+positional independence	위치 독립성	translate
 proportional hazards	proportional hazards	keep
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep

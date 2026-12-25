@@ -1,10 +1,24 @@
 #en	ko	mode
 alternative splicing	alternative splicing	keep
 antisense oligonucleotide	antisense oligonucleotide	keep
+binding pocket	결합 포켓	translate
 cell fate	세포 운명	translate
 chromatin accessibility	chromatin accessibility	keep
+composite element	복합 조절 요소	translate
+consensus sequence	컨센서스 서열	translate
+digital genomic footprinting	디지털 genome 풋프린팅	translate
 fusion transcript	fusion transcript	keep
+half-site	반쪽 결합 부위	translate
 intron retention	intron retention	keep
 isoform	isoform	keep
+major groove	주홈	translate
+minor groove	부홈	translate
+naked DNA	단백질이 결합하지 않은 DNA	translate
+nucleosome-free region	뉴클레오솜이 없는 구간	translate
+physical occupancy	물리적 점유	translate
 post-translational modification	post-translational modification	keep
+regulatory element	조절 요소	translate
+sequence logo	서열 로고	translate
 synthetic enhancer	합성 인핸서	translate
+transcription factor family	전사인자 계열	translate
+zinc finger	아연 손가락	translate

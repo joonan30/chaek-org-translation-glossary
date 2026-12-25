@@ -1,7 +1,10 @@
 #en	ko	mode
+accessibility deviation	접근성 편차	translate
+autonormalization	자동 정규화	translate
 batch correction	batch correction	keep
 batch effect	batch effect	keep
 batch effect removal	batch effect removal	keep
+compositional artifact	염기 조성에 따른 인위적 신호	translate
 deconvolution	deconvolution	keep
 differential abundance	differential abundance	keep
 differential accessibility	differential accessibility	keep
@@ -11,11 +14,20 @@ differential gene expression	differential gene expression	keep
 differential methylation	differential methylation	keep
 differential phosphorylation	differential phosphorylation	keep
 differential splicing	differential splicing	keep
+differentially accessible peak	접근성에 차이가 있는 피크	translate
 differentially expressed gene	differentially expressed gene	keep
 fold change	fold change	keep
+fragment count	DNA 단편 수	translate
 log2 fold change	log2 fold change	keep
+matched background	매칭한 배경	translate
+motif enrichment	motif enrichment	keep
+motif hit	motif 일치	translate
 multi-omics	멀티오믹스	translate
 omics	오믹스	translate
 peak calling	peak calling	keep
 phosphopeptide enrichment	인산화 펩타이드 농축	translate
+position frequency matrix	위치 빈도 행렬	translate
+position probability matrix	위치 확률 행렬	translate
+position weight matrix	위치 가중치 행렬	translate
 proteogenomic	proteogenomic	keep
+pseudocount	가상 카운트	translate

@@ -2,6 +2,7 @@
 censoring	censoring	keep
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
+dynamic programming	동적 계획법	translate
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
 hazard ratio	hazard ratio	keep
@@ -13,3 +14,4 @@ relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+transition probability	상태 전이 확률	translate

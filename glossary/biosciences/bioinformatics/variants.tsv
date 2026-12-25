@@ -33,6 +33,7 @@ rare variant	rare variant	keep
 reference call	기준 서열과 일치한다는 판정	translate
 single-nucleotide variant	single-nucleotide variant	keep
 splicing variant	splicing variant	keep
+strand bias	가닥 편향	translate
 structural variant	structural variant	keep
 synonymous variant	synonymous variant	keep
 tandem duplication	tandem duplication	keep

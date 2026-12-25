@@ -1,7 +1,10 @@
 #en	ko	mode
 aligner	aligner	keep
+alignment gap	갭	translate
+base quality	염기 품질	translate
 callset	callset	keep
 coverage	coverage	keep
+discordant read	불일치 read	translate
 long-read	롱리드	translate
 long-read sequencing	롱리드 시퀀싱	translate
 low-complexity region	low-complexity region	keep

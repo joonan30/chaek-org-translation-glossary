@@ -3,7 +3,10 @@ binomial distribution	binomial distribution	keep
 hypergeometric distribution	hypergeometric distribution	keep
 null distribution	null distribution	keep
 overdispersion	overdispersion	keep
+posterior error probability	사후 오류 확률	translate
+posterior odds	사후 오즈	translate
 posterior probability	posterior probability	keep
+prior odds	사전 오즈	translate
 prior probability	prior probability	keep
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep

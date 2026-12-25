@@ -5,6 +5,8 @@ cell fate	세포 운명	translate
 chromatin accessibility	chromatin accessibility	keep
 fusion transcript	fusion transcript	keep
 intron retention	intron retention	keep
+ion channel	이온 채널	translate
 isoform	isoform	keep
+ortholog	직계상동유전자	translate
 post-translational modification	post-translational modification	keep
 synthetic enhancer	합성 인핸서	translate

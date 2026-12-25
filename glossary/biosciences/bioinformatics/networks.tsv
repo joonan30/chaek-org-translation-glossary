@@ -1,16 +1,22 @@
 #en	ko	mode
+background universe	배경 유전자 집합	translate
+canonical pathway	정준 경로	translate
+domain ontology	분야 특화 온톨로지	translate
 dynamic tree cut	dynamic tree cut	keep
+electronic annotation	전산 추론 기반 주석	translate
 enrichment analysis	enrichment 분석	translate
 enrichment heatmap	enrichment 히트맵	translate
 gene co-expression	gene co-expression	keep
 gene co-expression network	gene co-expression network	keep
 gene regulatory network	gene regulatory network	keep
+gene-by-pathway incidence matrix	유전자–경로 소속 관계 행렬	translate
 GO enrichment	GO 연관 분석	translate
 hub gene	hub gene	keep
 module eigengene	module eigengene	keep
 node degree	node degree	keep
 node strength	node strength	keep
 over-representation analysis	over-representation analysis	keep
+overlapping gene	중첩 유전자	translate
 pathway enrichment	경로 연관 분석	translate
 prior knowledge network	prior knowledge network	keep
 scale-free network	scale-free network	keep

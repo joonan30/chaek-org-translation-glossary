@@ -5,5 +5,6 @@ null distribution	null distribution	keep
 overdispersion	overdispersion	keep
 posterior probability	posterior probability	keep
 prior probability	prior probability	keep
+sampling without replacement	비복원 추출	translate
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep

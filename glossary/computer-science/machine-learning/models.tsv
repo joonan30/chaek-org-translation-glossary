@@ -1,13 +1,25 @@
 #en	ko	mode
 ablation analysis	ablation analysis	keep
 ablation study	ablation study	keep
+cluster centroid	군집 중심점	translate
 consensus clustering	consensus clustering	keep
 convolutional neural network	convolutional neural network	keep
 cross-validation	cross-validation	keep
 dev set	dev set	keep
 evaluation set	evaluation set	keep
+Gaussian mixture model	가우스 혼합 모형	translate
 genomic language model	genomic language model	keep
+hard assignment	확정적 배정	translate
+k-means clustering	k-평균 군집화	translate
+k-nearest neighbors	k-최근접 이웃	translate
 knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
+mixing proportion	혼합 비율	translate
 neural stochastic differential equation	신경 확률미분방정식	translate
+objective function	목적함수	translate
 random forest	random forest	keep
+root mean squared error	평균제곱근오차	translate
+silhouette coefficient	실루엣 계수	translate
+soft membership probability	소속 확률	translate
+unsupervised clustering	비지도 군집화	translate
+within-cluster sum of squares	군집 내 제곱합	translate

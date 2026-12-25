@@ -1,15 +1,27 @@
 #en	ko	mode
+Bayesian information criterion	베이즈 정보 기준	translate
 censoring	censoring	keep
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
+complete case	완전 관측 사례	translate
+feature coverage	측정값 확보 비율	translate
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
 hazard ratio	hazard ratio	keep
 incidence rate ratio	incidence rate ratio	keep
 linear mixed model	linear mixed model	keep
+missing at random	무작위 결측	translate
+missing completely at random	완전 무작위 결측	translate
+missing not at random	비무작위 결측	translate
+missing value	결측값	translate
+missingness mechanism	결측 기전	translate
+mixture distribution	혼합분포	translate
+model selection	모형 선택	translate
 odds ratio	odds ratio	keep
 proportional hazards	proportional hazards	keep
+regularity conditions	정칙조건	translate
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+spherical covariance	구형 공분산	translate

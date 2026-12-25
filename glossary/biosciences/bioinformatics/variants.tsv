@@ -20,6 +20,7 @@ indel	indel	keep
 loss of function	loss of function	keep
 loss-of-function	loss-of-function	keep
 missense variant	missense variant	keep
+missing genotype call	결측 유전형	translate
 mutation	mutation	keep
 mutation rate	mutation rate	keep
 noncoding variant	noncoding variant	keep

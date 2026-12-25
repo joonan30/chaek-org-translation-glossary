@@ -15,5 +15,6 @@ polygenic burden	polygenic burden	keep
 polygenic risk score	polygenic risk score	keep
 polygenic score	polygenic score	keep
 replication cohort	replication cohort	keep
+summary statistics	요약 통계량	translate
 transcriptome-wide association study	transcriptome-wide association study	keep
 variant burden	variant burden	keep

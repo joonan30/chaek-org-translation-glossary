@@ -7,6 +7,7 @@ gene co-expression network	gene co-expression network	keep
 gene regulatory network	gene regulatory network	keep
 GO enrichment	GO 연관 분석	translate
 hub gene	hub gene	keep
+minimum spanning tree	최소 신장 트리	translate
 module eigengene	module eigengene	keep
 node degree	node degree	keep
 node strength	node strength	keep

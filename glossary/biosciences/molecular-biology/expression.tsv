@@ -3,8 +3,20 @@ alternative splicing	alternative splicing	keep
 antisense oligonucleotide	antisense oligonucleotide	keep
 cell fate	세포 운명	translate
 chromatin accessibility	chromatin accessibility	keep
+clonal lineage	클론 계통	translate
+convergent differentiation	수렴 분화	translate
+dedifferentiation	역분화	translate
+effector program	효과기 유전자 발현 프로그램	translate
+fate commitment	세포 운명 결정	translate
 fusion transcript	fusion transcript	keep
 intron retention	intron retention	keep
 isoform	isoform	keep
+mRNA degradation rate	mRNA 분해 속도 상수	translate
+multipotency	다분화능	translate
+myoblast	근아세포	translate
 post-translational modification	post-translational modification	keep
+spliced mRNA	스플라이싱된 mRNA	translate
+splicing rate	스플라이싱 속도 상수	translate
 synthetic enhancer	합성 인핸서	translate
+transdifferentiation	전환분화	translate
+unspliced pre-mRNA	스플라이싱되지 않은 전구 mRNA	translate

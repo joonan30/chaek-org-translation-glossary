@@ -2,6 +2,7 @@
 binomial test	binomial test	keep
 Bonferroni correction	Bonferroni correction	keep
 confidence interval	confidence interval	keep
+double dipping	데이터 이중 사용	translate
 enrichment test	enrichment 검정	translate
 false discovery rate	false discovery rate	keep
 family of tests	family of tests	keep

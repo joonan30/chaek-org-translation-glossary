@@ -1,9 +1,13 @@
 #en	ko	mode
+absorbing Markov chain	흡수 마르코프 연쇄	translate
 binomial distribution	binomial distribution	keep
 hypergeometric distribution	hypergeometric distribution	keep
 null distribution	null distribution	keep
 overdispersion	overdispersion	keep
 posterior probability	posterior probability	keep
 prior probability	prior probability	keep
+random walk	무작위 보행	translate
+row-stochastic transition matrix	행 확률 전이 행렬	translate
+stationary distribution	정상분포	translate
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep

@@ -1,4 +1,5 @@
 #en	ko	mode
+cosine shrinkage	코사인 수축	translate
 cosine similarity	cosine similarity	keep
 independent component analysis	independent component analysis	keep
 latent factor	latent factor	keep
@@ -6,4 +7,5 @@ matrix factorization	matrix factorization	keep
 non-negative matrix factorization	non-negative matrix factorization	keep
 optimal transport	최적수송	translate
 principal component analysis	principal component analysis	keep
+principal curve	주곡선	translate
 singular value decomposition	singular value decomposition	keep

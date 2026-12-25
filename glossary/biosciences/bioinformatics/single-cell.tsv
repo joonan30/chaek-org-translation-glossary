@@ -1,16 +1,32 @@
 #en	ko	mode
 ambient RNA	ambient RNA	keep
+asynchronous differentiation	비동기적 분화	translate
+biological jitter	생물학적 변동	translate
+branch-divergence test	분기 간 발현 패턴 차이 검정	translate
+capture depth	포획 깊이	translate
 cell segmentation	cell segmentation	keep
+developmental manifold	분화 다양체	translate
 doublet	doublet	keep
 doublet removal	doublet removal	keep
+fate probability	운명 확률	translate
+first-order moment	1차 적률	translate
+held-out gene	검증용 유전자	translate
 highly variable gene	highly variable gene	keep
+latent time	잠재 시간	translate
+lineage barcode	계통 바코드	translate
+phase portrait	위상도	translate
+progenitor stem	전구세포 경로	translate
 pseudobulk	pseudobulk	keep
 pseudotime	pseudotime	keep
 RNA velocity	RNA velocity	keep
+root cell	시작 세포	translate
+shared stem	공통 초기 경로	translate
 single-cell state dynamics modelling	단일세포 상태 동역학 모델링	translate
+soft lineage weight	계통별 소속 가중치	translate
 spatial autocorrelation	spatial autocorrelation	keep
 spatial domain	spatial domain	keep
 spatial transcriptomics	spatial transcriptomics	keep
 spatially variable gene	spatially variable gene	keep
+technical dropout	기술적 드롭아웃	translate
 trajectory inference	trajectory inference	keep
 virtual cell	가상세포	translate

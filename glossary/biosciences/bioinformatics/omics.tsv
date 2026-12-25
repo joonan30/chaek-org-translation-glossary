@@ -2,6 +2,8 @@
 batch correction	batch correction	keep
 batch effect	batch effect	keep
 batch effect removal	batch effect removal	keep
+confounded batch effect	실험 조건과 교락된 batch effect	translate
+coordinated expression	일관된 발현	translate
 deconvolution	deconvolution	keep
 differential abundance	differential abundance	keep
 differential accessibility	differential accessibility	keep
@@ -12,10 +14,13 @@ differential methylation	differential methylation	keep
 differential phosphorylation	differential phosphorylation	keep
 differential splicing	differential splicing	keep
 differentially expressed gene	differentially expressed gene	keep
+expression matrix	발현 행렬	translate
 fold change	fold change	keep
 log2 fold change	log2 fold change	keep
+low-count filtering	read count가 낮은 유전자의 필터링	translate
 multi-omics	멀티오믹스	translate
 omics	오믹스	translate
+orthogonal assay	서로 다른 측정 원리에 기반한 검증 실험	translate
 peak calling	peak calling	keep
 phosphopeptide enrichment	인산화 펩타이드 농축	translate
 proteogenomic	proteogenomic	keep

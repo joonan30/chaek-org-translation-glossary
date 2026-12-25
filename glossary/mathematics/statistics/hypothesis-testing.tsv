@@ -1,24 +1,31 @@
 #en	ko	mode
+adaptive multilevel splitting	적응형 다단계 분할	translate
 binomial test	binomial test	keep
 Bonferroni correction	Bonferroni correction	keep
+competitive gene set test	경쟁 검정	translate
 confidence interval	confidence interval	keep
 enrichment test	enrichment 검정	translate
 false discovery rate	false discovery rate	keep
 family of tests	family of tests	keep
 family-wise error rate	family-wise error rate	keep
 Fisher's exact test	Fisher's exact test	keep
+gene-label permutation	유전자 라벨 permutation	translate
 hypergeometric test	hypergeometric test	keep
 likelihood ratio test	likelihood ratio test	keep
 Mann-Whitney U test	Mann-Whitney U test	keep
+nominal false-positive rate	명목 위양성률	translate
 null hypothesis	null hypothesis	keep
 null model	null model	keep
 one-sided test	one-sided test	keep
 P-value	P-value	keep
 permutation test	permutation test	keep
+phenotype permutation	표현형 permutation	translate
 Q-value	Q-value	keep
+sample-label permutation	시료 라벨 permutation	translate
 significance level	significance level	keep
 statistical power	statistical power	keep
 two-sided test	two-sided test	keep
+Type I error	제1종 오류	translate
 Wald test	Wald test	keep
 Wilcoxon rank-sum test	Wilcoxon rank-sum test	keep
 Z-score	Z-score	keep

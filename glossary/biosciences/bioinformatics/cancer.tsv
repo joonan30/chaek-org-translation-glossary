@@ -1,12 +1,18 @@
 #en	ko	mode
 copy number signature	copy number 시그니쳐	translate
+de novo extraction	신규 시그니쳐 추출	translate
 exposure	exposure	keep
 gene fusion	gene fusion	keep
 loss of heterozygosity	loss of heterozygosity	keep
 loss-of-heterozygosity	loss-of-heterozygosity	keep
 matched normal	matched normal	keep
 microsatellite instability	microsatellite instability	keep
+mutation channel	mutation 채널	translate
 mutation signature	mutation 시그니쳐	translate
+mutation spectrum	mutation 스펙트럼	translate
+mutational catalog	mutation 목록	translate
 mutational signature	mutation 시그니쳐	translate
+reference fitting	기준 시그니쳐 적합	translate
+sequence opportunity	mutation 발생 가능 위치 수	translate
 somatic variant	somatic variant	keep
 tumor purity	tumor purity	keep

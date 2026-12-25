@@ -2,6 +2,7 @@
 aligner	aligner	keep
 callset	callset	keep
 coverage	coverage	keep
+exome capture	exome 포획	translate
 long-read	롱리드	translate
 long-read sequencing	롱리드 시퀀싱	translate
 low-complexity region	low-complexity region	keep

@@ -8,3 +8,6 @@ intron retention	intron retention	keep
 isoform	isoform	keep
 post-translational modification	post-translational modification	keep
 synthetic enhancer	합성 인핸서	translate
+transcribed strand	전사 주형 가닥	translate
+transcriptional strand asymmetry	전사 가닥 비대칭성	translate
+untranscribed strand	비주형 가닥	translate

@@ -19,7 +19,9 @@ genotype likelihood	유전형 우도	translate
 indel	indel	keep
 loss of function	loss of function	keep
 loss-of-function	loss-of-function	keep
+microhomology	미세상동성	translate
 missense variant	missense variant	keep
+mutagenesis	mutation 생성 과정	translate
 mutation	mutation	keep
 mutation rate	mutation rate	keep
 noncoding variant	noncoding variant	keep
@@ -31,6 +33,8 @@ rare deleterious variant	rare deleterious variant	keep
 rare noncoding variant	rare noncoding variant	keep
 rare variant	rare variant	keep
 reference call	기준 서열과 일치한다는 판정	translate
+replication slippage	복제 미끄러짐	translate
+sequence context	서열 문맥	translate
 single-nucleotide variant	single-nucleotide variant	keep
 splicing variant	splicing variant	keep
 structural variant	structural variant	keep

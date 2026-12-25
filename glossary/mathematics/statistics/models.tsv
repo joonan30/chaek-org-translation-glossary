@@ -1,12 +1,16 @@
 #en	ko	mode
+bootstrap	부트스트랩	translate
 censoring	censoring	keep
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
+goodness of fit	적합도	translate
 hazard ratio	hazard ratio	keep
+identifiability	식별 가능성	translate
 incidence rate ratio	incidence rate ratio	keep
 linear mixed model	linear mixed model	keep
+nonnegative least squares	비음수 최소제곱법	translate
 odds ratio	odds ratio	keep
 proportional hazards	proportional hazards	keep
 relative risk	relative risk	keep

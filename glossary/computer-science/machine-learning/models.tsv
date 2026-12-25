@@ -1,13 +1,21 @@
 #en	ko	mode
 ablation analysis	ablation analysis	keep
 ablation study	ablation study	keep
+automatic relevance determination	자동 관련성 결정	translate
 consensus clustering	consensus clustering	keep
 convolutional neural network	convolutional neural network	keep
 cross-validation	cross-validation	keep
 dev set	dev set	keep
 evaluation set	evaluation set	keep
+Frobenius norm	프로베니우스 노름	translate
 genomic language model	genomic language model	keep
+global minimum	전역 최소점	translate
+held-out test	따로 남겨 둔 자료로 하는 검증	translate
 knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
+local minimum	국소 최소점	translate
+multiplicative update	곱셈 갱신	translate
 neural stochastic differential equation	신경 확률미분방정식	translate
 random forest	random forest	keep
+scale ambiguity	척도 불확정성	translate
+step size	스텝 크기	translate

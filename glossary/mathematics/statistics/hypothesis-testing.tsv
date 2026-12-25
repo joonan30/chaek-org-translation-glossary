@@ -17,6 +17,7 @@ P-value	P-value	keep
 permutation test	permutation test	keep
 Q-value	Q-value	keep
 significance level	significance level	keep
+significance threshold	유의성 기준값	translate
 statistical power	statistical power	keep
 two-sided test	two-sided test	keep
 Wald test	Wald test	keep

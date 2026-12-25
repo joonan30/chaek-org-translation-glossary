@@ -1,15 +1,25 @@
 #en	ko	mode
+additive model	가산 모형	translate
+binary outcome	이분형 결과	translate
 censoring	censoring	keep
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
+estimator	추정량	translate
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
 hazard ratio	hazard ratio	keep
 incidence rate ratio	incidence rate ratio	keep
+indicator variable	지시변수	translate
 linear mixed model	linear mixed model	keep
 odds ratio	odds ratio	keep
+phenotypic variance	표현형 분산	translate
+pooled estimate	통합 추정치	translate
 proportional hazards	proportional hazards	keep
+quantitative trait	양적 형질	translate
+random variable	확률변수	translate
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+target population	목표 모집단	translate
+weighted average	가중평균	translate

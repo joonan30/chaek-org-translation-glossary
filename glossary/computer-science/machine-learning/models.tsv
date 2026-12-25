@@ -1,13 +1,19 @@
 #en	ko	mode
 ablation analysis	ablation analysis	keep
 ablation study	ablation study	keep
+binary indicator variable	이진 지시변수	translate
 consensus clustering	consensus clustering	keep
 convolutional neural network	convolutional neural network	keep
 cross-validation	cross-validation	keep
 dev set	dev set	keep
 evaluation set	evaluation set	keep
 genomic language model	genomic language model	keep
+integer linear program	정수 선형계획 문제	translate
+integer linear programming	정수 선형계획법	translate
 knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
 neural stochastic differential equation	신경 확률미분방정식	translate
+optimal solution	최적해	translate
 random forest	random forest	keep
+resampling	재표집	translate
+selection frequency	선택 빈도	translate

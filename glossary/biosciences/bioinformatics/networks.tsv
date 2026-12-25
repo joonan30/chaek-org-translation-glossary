@@ -14,4 +14,6 @@ over-representation analysis	over-representation analysis	keep
 pathway enrichment	경로 연관 분석	translate
 prior knowledge network	prior knowledge network	keep
 scale-free network	scale-free network	keep
+subnetwork	부분 네트워크	translate
+substrate set	기질 집합	translate
 topological overlap matrix	topological overlap matrix	keep

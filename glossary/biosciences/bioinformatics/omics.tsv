@@ -13,9 +13,18 @@ differential phosphorylation	differential phosphorylation	keep
 differential splicing	differential splicing	keep
 differentially expressed gene	differentially expressed gene	keep
 fold change	fold change	keep
+kinase-substrate enrichment analysis	인산화효소-기질 풍부도 분석	translate
 log2 fold change	log2 fold change	keep
 multi-omics	멀티오믹스	translate
 omics	오믹스	translate
+parent protein	모단백질	translate
 peak calling	peak calling	keep
+phosphopeptide	인산화 펩타이드	translate
 phosphopeptide enrichment	인산화 펩타이드 농축	translate
+phosphoproteome	인산화 단백질체	translate
+phosphoproteomics	인산화 단백질체 분석	translate
+phosphosite	인산화 부위	translate
+protein abundance	단백질 존재량	translate
 proteogenomic	proteogenomic	keep
+site localization	변형 부위 결정	translate
+site occupancy	부위 점유율	translate

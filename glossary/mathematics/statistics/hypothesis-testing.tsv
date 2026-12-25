@@ -1,4 +1,6 @@
 #en	ko	mode
+adjusted p-value	보정 p-value	translate
+anti-conservative	비보수적	translate
 binomial test	binomial test	keep
 Bonferroni correction	Bonferroni correction	keep
 confidence interval	confidence interval	keep
@@ -7,17 +9,32 @@ false discovery rate	false discovery rate	keep
 family of tests	family of tests	keep
 family-wise error rate	family-wise error rate	keep
 Fisher's exact test	Fisher's exact test	keep
+forward cumulative maximum	정방향 누적 최댓값	translate
 hypergeometric test	hypergeometric test	keep
+Independent Hypothesis Weighting	독립 가설 가중치 부여	translate
 likelihood ratio test	likelihood ratio test	keep
+local false discovery rate	국소 false discovery rate	translate
+local false sign rate	국소 부호 오류율	translate
 Mann-Whitney U test	Mann-Whitney U test	keep
+multiple testing correction	다중검정 보정	translate
 null hypothesis	null hypothesis	keep
 null model	null model	keep
 one-sided test	one-sided test	keep
 P-value	P-value	keep
+per-comparison error rate	개별 비교 오류율	translate
 permutation test	permutation test	keep
+positive regression dependence on a subset	부분집합에 대한 양의 회귀 의존성	translate
+post-selection artifact	결과 선택에 따른 왜곡	translate
 Q-value	Q-value	keep
+raw p-value	보정 전 p-value	translate
+realized FDP	실제 FDP	translate
+reverse cumulative minimum	역방향 누적 최솟값	translate
 significance level	significance level	keep
 statistical power	statistical power	keep
+step-down procedure	단계적 하향 절차	translate
+step-up procedure	단계적 상향 절차	translate
+target-decoy competition	표적-미끼 경쟁	translate
+true-null proportion	참인 null hypothesis의 비율	translate
 two-sided test	two-sided test	keep
 Wald test	Wald test	keep
 Wilcoxon rank-sum test	Wilcoxon rank-sum test	keep

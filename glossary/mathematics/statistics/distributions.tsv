@@ -1,9 +1,14 @@
 #en	ko	mode
 binomial distribution	binomial distribution	keep
 hypergeometric distribution	hypergeometric distribution	keep
+marginal distribution	주변분포	translate
+mixture density	혼합 밀도	translate
 null distribution	null distribution	keep
 overdispersion	overdispersion	keep
 posterior probability	posterior probability	keep
 prior probability	prior probability	keep
+sampling noise	표본추출 잡음	translate
+two-groups mixture model	두 집단 혼합 모형	translate
+unimodal prior	단봉 사전분포	translate
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep

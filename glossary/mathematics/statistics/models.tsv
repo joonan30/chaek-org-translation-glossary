@@ -1,15 +1,27 @@
 #en	ko	mode
+adaptive shrinkage	적응적 수축	translate
+bias–variance tradeoff	편향–분산 절충 관계	translate
 censoring	censoring	keep
+closed-form	폐형식	translate
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
+compositional constraint	조성 데이터의 제약	translate
+cross-fitting	교차 적합	translate
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
 hazard ratio	hazard ratio	keep
+holdout fold	학습에서 제외한 폴드	translate
 incidence rate ratio	incidence rate ratio	keep
+leaky covariate	정보 누출이 있는 공변량	translate
+least concave majorant	최소 오목 상계	translate
 linear mixed model	linear mixed model	keep
+model misspecification	모형의 잘못된 설정	translate
 odds ratio	odds ratio	keep
 proportional hazards	proportional hazards	keep
+quintile group	5분위 그룹	translate
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+stacked bar chart	누적 막대그래프	translate
+variance shrinkage	분산 수축	translate

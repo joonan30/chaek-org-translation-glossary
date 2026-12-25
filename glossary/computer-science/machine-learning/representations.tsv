@@ -6,4 +6,6 @@ matrix factorization	matrix factorization	keep
 non-negative matrix factorization	non-negative matrix factorization	keep
 optimal transport	최적수송	translate
 principal component analysis	principal component analysis	keep
+reconstruction error	재구성 오차	translate
+right singular vector	우특이벡터	translate
 singular value decomposition	singular value decomposition	keep

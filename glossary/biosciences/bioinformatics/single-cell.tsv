@@ -4,6 +4,7 @@ cell segmentation	cell segmentation	keep
 doublet	doublet	keep
 doublet removal	doublet removal	keep
 highly variable gene	highly variable gene	keep
+metacell	메타셀	translate
 pseudobulk	pseudobulk	keep
 pseudotime	pseudotime	keep
 RNA velocity	RNA velocity	keep

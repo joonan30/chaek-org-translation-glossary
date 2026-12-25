@@ -1,17 +1,25 @@
 #en	ko	mode
+average linkage	평균 연결법	translate
 dynamic tree cut	dynamic tree cut	keep
 enrichment analysis	enrichment 분석	translate
 enrichment heatmap	enrichment 히트맵	translate
 gene co-expression	gene co-expression	keep
 gene co-expression network	gene co-expression network	keep
 gene regulatory network	gene regulatory network	keep
+gene significance	유전자 유의성	translate
 GO enrichment	GO 연관 분석	translate
 hub gene	hub gene	keep
 module eigengene	module eigengene	keep
+module membership	모듈 소속도	translate
+module preservation	모듈 보존성	translate
 node degree	node degree	keep
 node strength	node strength	keep
 over-representation analysis	over-representation analysis	keep
 pathway enrichment	경로 연관 분석	translate
 prior knowledge network	prior knowledge network	keep
 scale-free network	scale-free network	keep
+shared neighbor	공통 이웃	translate
+signed network	부호 있는 네트워크	translate
+soft-threshold power	소프트 임계화 지수	translate
 topological overlap matrix	topological overlap matrix	keep
+weighted adjacency	인접 가중치	translate

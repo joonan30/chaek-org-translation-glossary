@@ -8,7 +8,9 @@ hazard ratio	hazard ratio	keep
 incidence rate ratio	incidence rate ratio	keep
 linear mixed model	linear mixed model	keep
 odds ratio	odds ratio	keep
+proportion of variance explained	분산 설명 비율	translate
 proportional hazards	proportional hazards	keep
+random intercept	임의 절편	translate
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep

@@ -3,8 +3,16 @@ alternative splicing	alternative splicing	keep
 antisense oligonucleotide	antisense oligonucleotide	keep
 cell fate	세포 운명	translate
 chromatin accessibility	chromatin accessibility	keep
+cis-regulatory enhancer	시스 조절 인핸서	translate
+dinucleotide shuffling	디뉴클레오타이드 빈도 보존 무작위화	translate
+distal enhancer	원위 인핸서	translate
 fusion transcript	fusion transcript	keep
+genomic context window	유전체 문맥 창	translate
 intron retention	intron retention	keep
+intronic branchpoint	인트론 분기점	translate
 isoform	isoform	keep
 post-translational modification	post-translational modification	keep
+splice junction	스플라이싱 접합부	translate
+splice site	스플라이싱 부위	translate
 synthetic enhancer	합성 인핸서	translate
+transcription start site	전사 개시점	translate

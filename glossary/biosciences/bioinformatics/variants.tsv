@@ -2,6 +2,7 @@
 allele balance	allele balance	keep
 allele-specific copy number	allele-specific copy number	keep
 call rate	판정률	translate
+causal variant	인과적 유전변이	translate
 common variant	common variant	keep
 copy number variant	copy number variant	keep
 cryptic exon	cryptic exon	keep

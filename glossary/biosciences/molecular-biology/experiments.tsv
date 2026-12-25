@@ -1,7 +1,10 @@
 #en	ko	mode
 isogenic	isogenic	keep
+knockout	녹아웃	translate
 massively-parallel reporter assay	massively-parallel reporter assay	keep
 MaveDB	MaveDB	keep
 non-isogenic	non-isogenic	keep
 perturbation	섭동	translate
+technical replicate	기술적 반복	translate
 wet lab	wet lab	keep
+wild-type	야생형	translate

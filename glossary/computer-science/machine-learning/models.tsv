@@ -1,13 +1,36 @@
 #en	ko	mode
 ablation analysis	ablation analysis	keep
 ablation study	ablation study	keep
+collinear redundancy	공선 중복성	translate
 consensus clustering	consensus clustering	keep
 convolutional neural network	convolutional neural network	keep
 cross-validation	cross-validation	keep
+cryptographic hash	암호학적 해시	translate
+data leakage	데이터 누수	translate
+data lineage	데이터 계보	translate
+database-snapshot leakage	데이터베이스 스냅샷 누수	translate
 dev set	dev set	keep
+donor-blocked split	공여자 단위 분할	translate
 evaluation set	evaluation set	keep
+feature attribution	예측 기여도 분석	translate
+feature selector	특성 선택기	translate
 genomic language model	genomic language model	keep
+hyperparameter	하이퍼파라미터	translate
+identifier-only floor	식별자 전용 기준선	translate
 knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
+modality ablation	모달리티 ablation	translate
+model replicate	반복 학습한 모형	translate
+nested cross-validation	중첩 cross-validation	translate
 neural stochastic differential equation	신경 확률미분방정식	translate
+non-learned baseline	비학습 기준선	translate
+out-of-fold	폴드 외	translate
+overfitting	과적합	translate
+post-hoc modality slicing	학습 후 모달리티 제거	translate
+provenance split	출처 기반 분할	translate
 random forest	random forest	keep
+receptive field	수용 영역	translate
+regularization	규제	translate
+regularization grid	규제 하이퍼파라미터 탐색 격자	translate
+transformer neural network	트랜스포머 신경망	translate
+view-drop ablation	뷰 제거 ablation	translate

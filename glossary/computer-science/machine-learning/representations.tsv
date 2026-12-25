@@ -1,9 +1,14 @@
 #en	ko	mode
 cosine similarity	cosine similarity	keep
+deep generative model	심층 생성 모형	translate
 independent component analysis	independent component analysis	keep
+joint latent space	공동 잠재 공간	translate
+joint representation	공동 표현	translate
+latent component	잠재 성분	translate
 latent factor	latent factor	keep
 matrix factorization	matrix factorization	keep
 non-negative matrix factorization	non-negative matrix factorization	keep
 optimal transport	최적수송	translate
+pretrained language embedding	사전학습 언어 임베딩	translate
 principal component analysis	principal component analysis	keep
 singular value decomposition	singular value decomposition	keep

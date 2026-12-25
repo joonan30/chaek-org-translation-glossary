@@ -12,10 +12,15 @@ differential methylation	differential methylation	keep
 differential phosphorylation	differential phosphorylation	keep
 differential splicing	differential splicing	keep
 differentially expressed gene	differentially expressed gene	keep
+donor	공여자	translate
 fold change	fold change	keep
 log2 fold change	log2 fold change	keep
+mass-spectrometry proteomics	질량분석 기반 단백질체학	translate
 multi-omics	멀티오믹스	translate
 omics	오믹스	translate
 peak calling	peak calling	keep
 phosphopeptide enrichment	인산화 펩타이드 농축	translate
 proteogenomic	proteogenomic	keep
+proteomics data	단백질체 데이터	translate
+transcriptomics data	전사체 데이터	translate
+variance-stabilizing transformation	분산 안정화 변환	translate

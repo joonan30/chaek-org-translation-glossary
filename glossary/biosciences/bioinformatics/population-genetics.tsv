@@ -6,6 +6,7 @@ allele number	allele의 총 갯수	translate
 alternate allele	alternate allele	keep
 co-segregation	co-segregation	keep
 compound heterozygous	compound heterozygous	keep
+cryptic relatedness	숨은 혈연관계	translate
 genetic ancestry	유전적 계통	translate
 genetic architecture	유전적 조성	translate
 genetic relatedness	genetic relatedness	keep
@@ -13,6 +14,7 @@ genome	genome	keep
 genotype	genotype	keep
 genotype imputation	genotype imputation	keep
 genotyping array	genotyping array	keep
+germline genetics	생식세포 계열의 유전적 특성	translate
 haplotype	haplotype	keep
 haplotype phasing	haplotype phasing	keep
 HLA typing	HLA typing	keep

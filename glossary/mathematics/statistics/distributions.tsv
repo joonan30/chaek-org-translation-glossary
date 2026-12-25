@@ -1,9 +1,12 @@
 #en	ko	mode
 binomial distribution	binomial distribution	keep
+cumulant generating function	누적량 생성함수	translate
 hypergeometric distribution	hypergeometric distribution	keep
 null distribution	null distribution	keep
+order statistic	순서통계량	translate
 overdispersion	overdispersion	keep
 posterior probability	posterior probability	keep
 prior probability	prior probability	keep
+saddlepoint approximation	안장점 근사	translate
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep

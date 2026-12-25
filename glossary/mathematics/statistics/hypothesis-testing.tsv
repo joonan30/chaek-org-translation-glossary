@@ -1,6 +1,8 @@
 #en	ko	mode
 binomial test	binomial test	keep
 Bonferroni correction	Bonferroni correction	keep
+Cauchy combination test	코시 결합 검정	translate
+confidence band	신뢰대	translate
 confidence interval	confidence interval	keep
 enrichment test	enrichment 검정	translate
 false discovery rate	false discovery rate	keep

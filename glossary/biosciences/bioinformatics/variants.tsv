@@ -17,7 +17,7 @@ gain-of-function	gain-of-function	keep
 gene constraint	gene constraint	keep
 genotype call	genotype 판정	translate
 genotype likelihood	genotype 우도	translate
-genotype quality	genotype 품질	translate
+genotype quality	유전형 품질	translate
 indel	indel	keep
 joint analysis	공동 분석	translate
 loss of function	loss of function	keep
